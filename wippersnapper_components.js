@@ -2249,7 +2249,7 @@ window.jsonComponentsObject = {
           "ambient-temp-fahrenheit",
           "relative-humidity"
         ],
-        "image": "https://cdn-shop.adafruit.com/640x480/5182-05.jpg",
+        "image": null,
         "productUrl": "https://www.adafruit.com/product/5182",
         "documentationUrl": "https://cdn-shop.adafruit.com/product-files/5182/5182_AM2315C.pdf",
         "address": "0x38",
