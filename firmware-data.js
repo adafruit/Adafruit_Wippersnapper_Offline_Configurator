@@ -1,4 +1,4 @@
-// Auto-generated on 2026-12-10 00:20:06
+// Auto-generated on 2026-12-11 00:20:19
 const FIRMWARE_DATA = {
   "releaseInfo": {
     "version": "1.0.0-offline-beta.5",
